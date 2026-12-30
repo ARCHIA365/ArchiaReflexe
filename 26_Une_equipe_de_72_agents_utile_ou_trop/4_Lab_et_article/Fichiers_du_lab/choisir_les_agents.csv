@@ -1,0 +1,3 @@
+﻿tâche;un seul agent suffit ?;compétence différente nécessaire;travail parallèle possible;agent choisi;contrôle humain
+Corriger une faute;oui;non;non;assistant principal;relecture
+Préparer une mise en ligne;non;oui;oui;développement + test + sécurité;validation avant publication

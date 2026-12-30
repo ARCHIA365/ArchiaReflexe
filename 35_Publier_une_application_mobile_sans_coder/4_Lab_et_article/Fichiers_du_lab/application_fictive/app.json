@@ -1,0 +1,2 @@
+{ "expo": { "name": "Archi Quiz", "slug": "archi-quiz", "version": "1.0.0",
+  "ios": { "bundleIdentifier": "com.exemple.quiz", "infoPlist": { "NSCameraUsageDescription": "Caméra" } } } }

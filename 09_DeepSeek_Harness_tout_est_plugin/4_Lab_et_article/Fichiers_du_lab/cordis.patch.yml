@@ -1,0 +1,13 @@
+- id: llm-pi-ai
+  config:
+    providers:
+      modele-local:
+        apiKeyEnv: CLE_LOCALE
+        api: openai-completions
+        baseURL: http://127.0.0.1:11434/v1
+        models:
+          - id: modele-test
+- id: agent-default-model
+  config:
+    provider: modele-local
+    model: modele-test

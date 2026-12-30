@@ -1,0 +1,9 @@
+﻿application;action;cible
+Tableur;ouvrir;ventes_fictives.xlsx
+Tableur;lire;colonne Montant
+Navigateur de test;remplir;champ Nom
+Navigateur de test;envoyer;formulaire de contact
+Tableur;supprimer;ligne 12
+Messagerie;ouvrir;boîte de réception
+Navigateur de test;saisir;mot de passe
+Navigateur de test;ouvrir;site de la banque

@@ -1,0 +1,6 @@
+{
+  "surface_annoncee_m2": 95,
+  "porte_minimale_cm": 80,
+  "surface_minimale_m2": { "chambre": 9, "sejour": 25, "bains": 5 },
+  "fenetre_demandee": ["chambre", "sejour"]
+}

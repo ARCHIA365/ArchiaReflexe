@@ -1,0 +1,1 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Chargement</title><h1>Catalogue ARCHIALEARN</h1><ul id="l"></ul><script>fetch('cours.json').then(r=>r.json()).then(d=>{for(const c of d){const e=document.createElement('li');e.textContent=c.cours+' : '+c.jours+' j';document.getElementById('l').append(e)}document.title=d.length+' cours chargés'})</script>

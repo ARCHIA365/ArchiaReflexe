@@ -1,0 +1,2 @@
+function n(e,r){return e>=10?r*.15:e>=5?r*.08:0}function a(e,r,c){let t=r*c,o=n(r,t);return{client:e,montant:t,remise:o,total:t-o}}async function u(e){return fetch("https://api.archialearn.example/devis",{method:"POST",body:JSON.stringify(e)})}var i=a("ARCHIFRIDAYS",6,300);console.log(`Total du devis : ${i.total} euros`);process.argv.includes("--envoyer")&&u(i);export{a as preparerDevis};
+//# sourceMappingURL=devis.js.map

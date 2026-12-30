@@ -1,0 +1,6 @@
+﻿ordre;cours;éditeur;adresse;projet associé;preuve à conserver;date prévue;terminé
+1;Generative AI for Beginners;Microsoft;https://github.com/microsoft/generative-ai-for-beginners;Assistant de révision fictif;dépôt et captures;;
+2;LLM Course;Hugging Face;https://huggingface.co/learn;Classer 50 avis fictifs;notebook commenté;;
+3;AI Agents for Beginners;Microsoft;https://github.com/microsoft/ai-agents-for-beginners;Agent avec une validation humaine;journal des décisions;;
+4;AI Agents Course;Hugging Face;https://huggingface.co/learn/agents-course;Comparer deux agents;tableau de résultats;;
+5;Community Computer Vision Course;Hugging Face;https://huggingface.co/learn;Trier des images libres de droits;mesure des erreurs;;

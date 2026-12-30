@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur vidéo ARCHIALEARN</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:620px;margin:40px auto;padding:0 20px;color:#14263a}
+label{display:block;margin:18px 0 6px;font-weight:bold}
+input,textarea{width:100%;box-sizing:border-box;padding:10px;font-size:16px}
+button{margin-top:18px;padding:12px 20px;font-size:16px}
+#etat{margin-top:22px;padding:14px;background:#eef4fa}
+</style>
+</head>
+<body>
+<h1>Générateur vidéo</h1>
+<form id="formulaire">
+<label for="code">Code d'accès</label><input id="code" type="password" autocomplete="off" required>
+<label for="description">Description de la vidéo</label><textarea id="description" rows="4" minlength="10" maxlength="600" required></textarea>
+<label for="duree">Durée en secondes</label><input id="duree" type="number" min="1" max="5" value="5" required>
+<button>Lancer</button>
+</form>
+<p id="etat" role="status">Aucune demande en cours.</p>
+<video id="video" controls hidden style="width:100%"></video>
+<script>
+const $ = (id) => document.getElementById(id);
+const entetes = () => ({ "Content-Type": "application/json", "x-code-acces": $("code").value });
+$("formulaire").addEventListener("submit", async (evenement) => {
+  evenement.preventDefault();
+  const bouton = evenement.target.querySelector("button");
+  bouton.disabled = true;
+  try {
+    let reponse = await fetch("/api/videos", { method: "POST", headers: entetes(), body: JSON.stringify({ description: $("description").value, duree: Number($("duree").value) }) });
+    let donnees = await reponse.json();
+    if (!reponse.ok) throw new Error(donnees.erreur);
+    const id = donnees.id;
+    while (["pending", "in_progress"].includes(donnees.etat)) {
+      $("etat").textContent = "Création en cours...";
+      await new Promise((r) => setTimeout(r, 5000));
+      reponse = await fetch("/api/videos?id=" + encodeURIComponent(id), { headers: entetes() });
+      donnees = await reponse.json();
+      if (!reponse.ok) throw new Error(donnees.erreur);
+    }
+    if (donnees.etat !== "completed") throw new Error("La création a échoué.");
+    reponse = await fetch("/api/videos?contenu=1&id=" + encodeURIComponent(id), { headers: entetes() });
+    if (!reponse.ok) throw new Error("Vidéo indisponible.");
+    $("video").src = URL.createObjectURL(await reponse.blob());
+    $("video").hidden = false;
+    $("etat").textContent = "Vidéo terminée. Coût : " + donnees.cout + " $.";
+  } catch (erreur) {
+    $("etat").textContent = erreur.message;
+  } finally {
+    bouton.disabled = false;
+  }
+});
+</script>
+</body>
+</html>

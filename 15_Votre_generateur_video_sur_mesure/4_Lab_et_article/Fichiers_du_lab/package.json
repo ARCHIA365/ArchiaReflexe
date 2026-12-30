@@ -1,0 +1,10 @@
+{
+  "name": "generateur-video-archialearn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node tests/serveur_local.js",
+    "test": "node --test tests/"
+  }
+}

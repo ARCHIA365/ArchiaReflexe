@@ -1,0 +1,11 @@
+﻿type;personne;achat;objection
+simulé;S1;oui;prix
+simulé;S2;oui;prix
+simulé;S3;non;manque de temps
+simulé;S4;oui;prix
+simulé;S5;oui;manque de temps
+réel;R1;non;accord du manager
+réel;R2;non;prix
+réel;R3;oui;certification absente
+réel;R4;non;accord du manager
+réel;R5;non;manque de temps

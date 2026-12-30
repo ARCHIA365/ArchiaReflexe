@@ -1,0 +1,5 @@
+{
+  "statusLine": { "type": "command",
+    "command": "python ~/.claude/barre_etat.py"
+  }
+}

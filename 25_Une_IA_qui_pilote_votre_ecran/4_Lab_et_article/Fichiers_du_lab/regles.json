@@ -1,0 +1,5 @@
+{
+  "applications_autorisees": ["Tableur", "Navigateur de test"],
+  "mots_a_confirmer": ["envoyer", "supprimer", "publier", "payer", "valider"],
+  "mots_refuses": ["mot de passe", "banque", "administrateur"]
+}

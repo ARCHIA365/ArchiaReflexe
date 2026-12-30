@@ -1,0 +1,8 @@
+﻿piece;type;longueur_m;largeur_m;porte_cm;fenetre
+Séjour;sejour;7,0;5,0;90;oui
+Cuisine;cuisine;4,0;3,0;80;oui
+Chambre 1;chambre;4,0;3,2;80;oui
+Chambre 2;chambre;3,4;2,5;80;oui
+Chambre 3;chambre;3,2;3,0;80;non
+Salle de bains;bains;2,5;2,2;70;non
+Entrée;entree;3,0;2,5;90;non

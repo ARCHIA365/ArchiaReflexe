@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recherche": { "url": "https://recherche.exemple.test/mcp", "headers": { "Authorization": "Bearer valeur-fictive" } },
+    "extraction": { "command": "npx", "args": ["-y", "extraction-fictive"], "env": { "EXTRACTION_API_KEY": "${EXTRACTION_API_KEY}" } },
+    "navigateur": { "command": "npx", "args": ["@playwright/mcp@latest"] },
+    "documentation": { "url": "https://documentation.exemple.test/mcp" }
+  }
+}

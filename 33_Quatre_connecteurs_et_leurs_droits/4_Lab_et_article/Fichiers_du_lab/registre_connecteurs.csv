@@ -1,0 +1,5 @@
+﻿connecteur;besoin;données envoyées;lire ou agir ?;droit minimal;responsable;date de revue
+Recherche;trouver une source;questions;lire;aucune donnée client;;
+Extraction;lire une page publique;adresse de la page;lire;sites autorisés;;
+Navigateur;tester notre site;pages ouvertes;agir;profil de test isolé;;
+Documentation;lire une documentation;question technique;lire;aucun code interne;;
